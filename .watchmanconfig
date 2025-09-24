@@ -1,1 +1,17 @@
-{}
+{
+  "ignore_dirs": [
+    "android",
+    "ios/build",
+    "ios/DerivedData", 
+    ".git",
+    "node_modules/.cache",
+    "node_modules/@types",
+    "node_modules/.bin",
+    "node_modules/*/android",
+    "node_modules/*/ios", 
+    "__tests__",
+    ".vscode",
+    ".idea",
+    "*.log"
+  ]
+}

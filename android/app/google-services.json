@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "692351156176",
+    "firebase_url": "https://moistureapp-8de74-default-rtdb.firebaseio.com",
+    "project_id": "moistureapp-8de74",
+    "storage_bucket": "moistureapp-8de74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692351156176:android:0d6e7e4bb385d8b052c3d5",
+        "android_client_info": {
+          "package_name": "com.moisturapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXo2loJqCvbWuuVolQ1uyLQJtdXtN1ny4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
